@@ -37,7 +37,7 @@ const usersArray = [
   }
 ]
 
-const usersObject = [
+const usersObject = {
   Spongebob: {
     id: 214,
     username: 'Spongebob',
@@ -53,11 +53,13 @@ const usersObject = [
     username: 'Patrick',
     password: 'whoareyoupeople???'
   }
-]
+}
 ```
 
 Compare and contrast these two options. Which would _you_ choose and why? What are the tradeoffs of each container? Consider how the container you choose makes it easy / difficult to find a user, to iterate through the users, etc...
 
 ### Response
 
-Add your response here...
+Given the two options above, I would choose an **array** of **objects** over an object of objects because having an array gives us the ability to iterate through all the **elements** using their **index** numbers. Iterating through the objects inside of an object like this would take more steps. This makes the information inside the array of objects more organized.
+
+On the other hand, if we were working with a very large dataset, an object of objects would be much faster at accessing individual objects using a unique username. It is also easier to erase or add specific users using the **property** name.  
